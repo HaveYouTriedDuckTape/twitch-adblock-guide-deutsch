@@ -1,47 +1,40 @@
-[← Zurück zur Übersicht](../README.md)
+[← Übersicht](../README.md) · Desktop-Browser
 
-# Purple Adblock (Desktop-Browser)
+# Purple Adblock
 
-**Bewertung:** ⭐⭐⭐⭐⭐ (1. Wahl für Livestreams)  
-**Plattformen:** Chrome, Firefox, Edge, Brave, Opera (auch als Userscript und für Firefox Android)  
-**Open Source:** Ja (Apache-2.0) | **Proxy nötig:** Nein (100 % lokal) | **Zuletzt geprüft:** 12/2026
+> **1. Wahl für Livestreams:** Schlanke, komplett lokale Open-Source-Erweiterung ohne Proxy.
+
+| Wertung | Plattform | Umfang | Proxy | Open Source | Stand |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| `★★★★★` | Chrome, Firefox, Edge, Brave, Opera | Nur Livestreams | Nein | Ja (Apache-2.0) | 12/2026 |
 
 ---
 
-## Was ist Purple Adblock?
+## Auf einen Blick
 
-**Purple Adblock** ist eine etablierte, quelloffene Browser-Erweiterung, die Twitch-Werbung in **Livestreams** komplett lokal im Browser blockiert – ohne Drittanbieter-Proxy und ohne Datenerfassung.
+| Stärken | Grenzen |
+| :--- | :--- |
+| 1-Klick-Installation (Chrome Web Store & Firefox Add-ons) | Blockiert **keine VODs**, Clips oder Seiten-Banner |
+| 100 % lokal, kein Proxy, keine Datenerfassung | Für Banner parallel normalen Adblocker (z. B. uBlock Origin) nutzen |
+| Pro Kanal per Toolbar-Button pausierbar; auch als Userscript | Für VOD-Schutz besser [TTV AB](ttv-ab.md) wählen |
 
-Die Erweiterung klinkt sich vor Twitch in den Web-Worker ein, wechselt bei erkannten Werbesegmenten automatisch auf saubere Backup-Player-Typen in deiner aktuellen Qualität, entfernt Werbe-Overlays und blockiert clientseitige Anfragen (`edge.ads.twitch.tv`).
-
-### Vorteile & Einschränkungen
-* **Vorteile:** Sehr einfache 1-Klick-Installation, kein externer Proxy, aktiv gepflegt (u. a. Fixes gegen Ton-/Bildversatz und fMP4-/Enhanced-Broadcasting-Aussetzer).
-* **Einschränkungen:** Blockiert **nur Livestreams** – keine VODs, keine Clips und keine Seiten-Banner. Für Seiten-Banner kannst du problemlos parallel einen normalen Blocker (z. B. uBlock Origin *ohne* Twitch-Scriptlet) nutzen. Wenn du auch VOD-Werbung blockieren möchtest, schau dir [TTV AB](ttv-ab.md) an.
+**Technik:** Klinkt sich lokal vor Twitch in den Web-Worker ein, wechselt bei Prerolls/Midrolls auf werbefreie Backup-Player-Typen in aktueller Qualität und blockiert clientseitige Anfragen (`edge.ads.twitch.tv`).
 
 ---
 
 ## Offizielle Quellen
 
-* **GitHub-Repository:** [github.com/arthurbolsoni/Purple-adblock](https://github.com/arthurbolsoni/Purple-adblock)
-* Die offiziellen Links zum **Chrome Web Store**, zu **Firefox Add-ons (AMO)** und zum Userscript findest du direkt im verlinkten GitHub-Repository.
+* **GitHub & Store-Links:** [github.com/arthurbolsoni/Purple-adblock](https://github.com/arthurbolsoni/Purple-adblock) *(verlinkt direkt zu Chrome Web Store, Firefox Add-ons & Userscript)*
 
 ---
 
-## Schritt-für-Schritt-Installation
+## Einrichtung
 
-1. Öffne das offizielle Repository [github.com/arthurbolsoni/Purple-adblock](https://github.com/arthurbolsoni/Purple-adblock).
-2. Klicke dort auf den offiziellen Store-Link für deinen Browser (Chrome Web Store für Chrome/Edge/Brave/Opera bzw. Firefox Add-ons für Firefox).
-3. Installiere die Erweiterung direkt aus dem Browser-Store.
-4. Deaktiviere alle anderen Twitch-spezifischen Video-Werbeblocker (z. B. TTV AB, TTV LOL PRO oder `vaft`-Skripte), damit es nicht zu Konflikten kommt.
-5. Lade geöffnete Twitch-Tabs einmal komplett neu (`Strg + F5`).
-
----
-
-## Tipps & Fehlerbehebung
-
-* **Blackscreen oder Error #2000:** Prüfe, ob noch ein zweiter Twitch-Video-Blocker oder ein altes `vaft`-Scriptlet in uBlock Origin aktiv ist.
-* **Banner-Werbung auf der Twitch-Startseite:** Da Purple Adblock gezielt den Livestream-Player schützt, ergänze bei Bedarf einen regulären Adblocker (ohne Twitch-Video-Scriptlet).
+1. Öffne [github.com/arthurbolsoni/Purple-adblock](https://github.com/arthurbolsoni/Purple-adblock).
+2. Klicke auf den offiziellen Store-Link für deinen Browser und installiere die Erweiterung.
+3. Deaktiviere alle anderen Twitch-Video-Blocker (z. B. TTV AB, TTV LOL PRO, `vaft`).
+4. Lade Twitch einmal hart neu (`Strg + F5`).
 
 ---
 
-[← Zurück zur Übersicht](../README.md)
+[← Zurück zur Übersicht](../README.md) · Auch mit VOD-Schutz: [TTV AB →](ttv-ab.md)

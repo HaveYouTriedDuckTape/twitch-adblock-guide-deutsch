@@ -1,50 +1,42 @@
-[← Zurück zur Übersicht](../README.md)
+[← Übersicht](../README.md) · Desktop-Browser
 
-# TTV LOL PRO (Proxy-basiert)
+# TTV LOL PRO
 
-**Bewertung:** ⭐⭐⭐☆☆ (Solider Fallback, wenn lokale Blocker streiken)  
-**Plattformen:** Firefox & Chromium-Browser (Chrome, Edge, Brave, Opera)  
-**Open Source:** Ja | **Proxy nötig:** **Ja** (HTTP, HTTPS, SOCKS4, SOCKS5) | **Zuletzt geprüft:** 12/2026
+> **Proxy-Fallback:** Leitet Stream-Playlist-Anfragen über HTTP-Proxys aus werbefreien Regionen um.
+
+| Wertung | Plattform | Umfang | Proxy | Open Source | Stand |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| `★★★☆☆` | Firefox, Chrome, Edge, Brave | Nur Livestreams | **Ja** (HTTP) | Ja (GPL-3.0) | 12/2026 |
 
 ---
 
-## Was ist TTV LOL PRO?
+## Auf einen Blick
 
-**TTV LOL PRO** verfolgt einen anderen Ansatz als lokale Playlist-Blocker: Die Erweiterung leitet gezielt die Stream-Playlist-Anfragen über einen Proxy-Server (unterstützt **HTTP, HTTPS, SOCKS4 und SOCKS5**) aus Regionen mit geringer oder keiner Twitch-Werbeauslieferung.
+| Stärken | Grenzen |
+| :--- | :--- |
+| Funktioniert oft, wenn lokale Blocker kurz streiken | Fremder Proxy sieht deine Playlist-Anfragen |
+| Unterstützt eigene Proxys & Kanal-Whitelist | Entfernt **keine VOD- & Banner-Werbung** (uBlock Origin nötig) |
+| Offizielle Wiki-Dokumentation & Status-Widget | Öffentliche Proxys gelegentlich überlastet oder auf 1080p60 begrenzt |
 
-Die Erweiterung nutzt Twitchs Usher-V2-API, kann abonnierte Kanäle auf Wunsch automatisch whitelisten (um den Proxy zu entlasten) und fällt automatisch auf den regulären Stream zurück, falls über den Proxy doch Werbung ausgeliefert wird.
-
-### Vorteile & Einschränkungen
-* **Vorteile:** Funktioniert oft auch dann weiter, wenn Twitch gerade lokale Backup-Stream-Methoden blockiert; unterstützt eigene Proxy-Server.
-* **Datenschutz- & Qualitäts-Hinweis:**
-  * Bei **öffentlichen Proxys** vertraust du fremden Servern deine Playlist-Anfragen an.
-  * Öffentliche Proxys sind gelegentlich überlastet oder fallen aus (was zu Ladekreisen oder Purple-Screens führen kann).
-  * Öffentliche Proxys deckeln die Stream-Qualität häufig auf **1080p60** (für 1440p/4K brauchst du in der Regel einen eigenen Proxy).
+> [!NOTE]
+> Der Entwickler empfiehlt ausdrücklich, parallel **uBlock Origin** (als allgemeinen Blocker, *ohne* Twitch-`vaft`-Skript) zu nutzen – andernfalls ist die volle Wirksamkeit nicht garantiert.
 
 ---
 
 ## Offizielle Quellen
 
-* **GitHub-Repository:** [github.com/younesaassila/ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro)
-* **Store-Links & Proxy-Dokumentation:** Direkt in der README und im Wiki des offiziellen GitHub-Repositories verlinkt.
+* **GitHub, Store-Links & Proxy-Wiki:** [github.com/younesaassila/ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro)
 
 ---
 
-## Schritt-für-Schritt-Installation
+## Einrichtung
 
-1. Öffne [github.com/younesaassila/ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro).
-2. Installiere die Erweiterung über den dort verlinkten offiziellen **Firefox Add-ons**- oder **Chrome Web Store**-Eintrag.
-3. Deaktiviere andere Twitch-Video-Blocker (wie Purple Adblock, TTV AB oder `vaft`).
-4. Öffne die Einstellungen von TTV LOL PRO und folge den Hinweisen im offiziellen Repository/Wiki zum Eintragen eines Proxys (öffentlich oder selbst gehostet).
-5. Aktiviere optional die Funktion, abonnierte Kanäle automatisch auszunehmen.
-6. Lade Twitch einmal komplett neu (`Strg + F5`).
-
----
-
-## Tipps & Fehlerbehebung
-
-* **Stream lädt nicht oder bricht ab:** Der eingetragene öffentliche Proxy ist wahrscheinlich überlastet oder temporär offline – wechsle in den Einstellungen auf einen anderen Proxy aus der Community-Liste oder auf eine lokale Lösung wie [Purple Adblock](purple-adblock.md).
+1. Öffne [github.com/younesaassila/ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro) und installiere die Erweiterung über den offiziellen Link.
+2. Entferne alle anderen Twitch-spezifischen Adblocker (inkl. `vaft`).
+3. Stelle sicher, dass **uBlock Origin** (ohne Twitch-Scriptlet) aktiv ist.
+4. Hinterlege in den TTV-LOL-PRO-Einstellungen bei Bedarf einen Proxy gemäß dem offiziellen Wiki.
+5. **Wichtig laut Entwickler:** Leere einmal deinen Browser-Cache und lade Twitch neu.
 
 ---
 
-[← Zurück zur Übersicht](../README.md)
+[← Zurück zur Übersicht](../README.md) · Ohne Proxy: [Purple Adblock →](purple-adblock.md)

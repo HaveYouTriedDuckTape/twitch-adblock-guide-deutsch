@@ -1,50 +1,38 @@
-[← Zurück zur Übersicht](../README.md)
+[← Übersicht](../README.md) · Native Desktop-Apps
 
-# XtraPlus Desktop (Windows-App)
+# XtraPlus Desktop (Windows)
 
-**Bewertung:** ⭐⭐⭐⭐☆ (Sehr starke neue Native-App für Windows)  
-**Plattformen:** Windows  
-**Open Source:** Ja | **Proxy nötig:** Nein (optional nutzbar) | **Zuletzt geprüft:** 12/2026
+> **Komplette Twitch-App ohne Browser:** Integrierter Rust-Adblocker, 4K, Live-DVR, Multistream & Emotes.
 
----
-
-## Was ist XtraPlus Desktop?
-
-**XtraPlus Desktop** ist ein neuer (Dezember 2026), kostenloser Open-Source-Twitch-Client für **Windows** aus demselben Umfeld wie die beliebte Android-/TV-App [XtraPlus](xtraplus-android.md). Die App läuft zu 100 % lokal ohne Tracking und ersetzt den Browser für Twitch komplett.
-
-### Features
-* Integrierter Adblocker (**Swap / Swap+** sowie optionaler Custom-Proxy-Support)
-* Hohe Qualität bis **1440p / 4K** (HEVC / AV1)
-* **Live-DVR** (im laufenden Livestream zurückspulen)
-* **Multistream** (bis zu 6 Kanäle gleichzeitig)
-* Kompletter Chat inkl. **7TV-, BTTV- und FFZ-Emotes**
-* Auto-Claim für Kanalpunkte und Drops
-
-> [!NOTE]
-> Da das Projekt noch sehr jung und aktiv in Entwicklung ist, empfiehlt sich regelmäßiges Prüfen der offiziellen GitHub-Releases auf Updates und Bugfixes.
+| Wertung | Plattform | Umfang | Proxy | Open Source | Stand |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| `★★★★☆` | Windows 10 / 11 (x64) | Livestreams, VODs & Chat | Optional | Ja (AGPL-3.0) | 12/2026 |
 
 ---
 
-## Offizielle Quelle
+## Auf einen Blick
 
-* **GitHub-Repository & Releases:** [github.com/razeNFR/XtraPlus-Desktop](https://github.com/razeNFR/XtraPlus-Desktop)
-
----
-
-## Schritt-für-Schritt-Installation
-
-1. Öffne die offizielle Releases-Seite unter [github.com/razeNFR/XtraPlus-Desktop/releases](https://github.com/razeNFR/XtraPlus-Desktop/releases).
-2. Lade dort ausschließlich die offizielle aktuelle Windows-Version des Entwicklers herunter.
-3. Installiere bzw. starte XtraPlus Desktop.
-4. Melde dich bei Bedarf in der App mit deinem Twitch-Konto an, um Chat, Follows und Kanalpunkte zu nutzen.
-5. Prüfe in den App-Einstellungen den gewünschten Adblock-Modus (standardmäßig **Swap / Swap+**; bei Bedarf kann zusätzlich ein eigener Proxy hinterlegt werden).
+| Stärken | Grenzen |
+| :--- | :--- |
+| 100 % lokal (SQLite, kein Tracking), `Swap` (bis 4K) & `Swap+` (1080p60) | Sehr junges Projekt (12/2026) – aktiv in Entwicklung |
+| Bis **1440p60/4K60** (HEVC/AV1), Live-DVR & **6x Multistream** | Windows-SmartScreen-Warnung mangels Code-Signing möglich |
+| Chat mit **7TV/BTTV/FFZ**, Auto-Drops/Punkte & Auto-Updater (SHA-256) | Aktuell nur für Windows 10/11 (x64) verfügbar |
 
 ---
 
-## Tipps & Fehlerbehebung
+## Offizielle Quellen
 
-* **Windows SmartScreen-Meldung:** Bei jungen Open-Source-Projekten ohne teures Code-Signing-Zertifikat kann Windows SmartScreen eine allgemeine Warnung anzeigen. Prüfe deshalb vor dem Ausführen immer genau, dass die Datei direkt von `github.com/razeNFR/XtraPlus-Desktop` stammt.
+* **GitHub & Releases:** [github.com/razeNFR/XtraPlus-Desktop](https://github.com/razeNFR/XtraPlus-Desktop)
 
 ---
 
-[← Zurück zur Übersicht](../README.md)
+## Einrichtung
+
+1. Öffne [github.com/razeNFR/XtraPlus-Desktop/releases](https://github.com/razeNFR/XtraPlus-Desktop/releases).
+2. Lade ausschließlich die offizielle aktuelle Windows-Version herunter und starte sie *(bei SmartScreen: „Weitere Informationen → Trotzdem ausführen“ – nur bei direktem Download vom Original-Repo!)*.
+3. Melde dich optional mit deinem Twitch-Konto an (für Follows, Chat, Punkte & Drops).
+4. Prüfe in den Einstellungen den Adblock-Modus (`Swap` für bis zu 4K, `Swap+` für nahtloses 1080p60; eigener HLS-/HTTP-/SOCKS-Proxy optional).
+
+---
+
+[← Zurück zur Übersicht](../README.md) · Für Android & TV: [XtraPlus (Android) →](xtraplus-android.md)

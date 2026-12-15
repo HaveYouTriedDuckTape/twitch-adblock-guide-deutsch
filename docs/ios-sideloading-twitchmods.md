@@ -1,46 +1,39 @@
-[← Zurück zur Übersicht](../README.md)
+[← Übersicht](../README.md) · iOS & iPadOS
 
-# TwitchAdBlock / TwitchMods für iOS (Sideloading)
+# TwitchAdBlock / TwitchMods (iOS Sideloading)
 
-**Bewertung:** ⭐⭐⭐☆☆ (Nur für Power-User, die zwingend eine native iOS-App wollen)  
-**Plattformen:** iOS / iPadOS  
-**Open Source:** Ja | **Proxy nötig:** **Ja** (integriert / konfigurierbar) | **Zuletzt geprüft:** 12/2026
+> **Für iOS-Power-User:** Gemoddete native Twitch-App mit Proxy-Adblock (Live + VOD) und Emotes.
+
+| Wertung | Plattform | Umfang | Proxy | Open Source | Stand |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| `★★★☆☆` | iOS / iPadOS | Livestreams **+ VODs** | **Ja** (integriert / eigen) | Ja (MIT) | 12/2026 |
 
 ---
 
-## Was ist TwitchAdBlock / TwitchMods?
+## Auf einen Blick
 
-**`gunnerkidBT/TwitchAdBlock` (TwitchMods)** ist ein aktiv gepflegter 2026er-Fork des früheren `level3tjg/TwitchAdBlock`-Projekts. Es handelt sich um eine modifizierte iOS-Twitch-App (`.ipa`) mit integriertem Proxy-Adblocking (für **Livestreams und VODs**) sowie **7TV-, BTTV- und FFZ-Emotes**.
-
-Bei abonnierten Kanälen oder aktivem Twitch Turbo überspringt die Mod den Proxy automatisch.
-
-### Vorteile & Einschränkungen
-* **Vorteile:** Volles natives Twitch-App-Gefühl auf iPhone/iPad inklusive Chat-Emotes und Live-/VOD-Blocking.
-* **Einschränkungen:** Erfordert **Sideloading** (über AltStore, SideStore, Feather oder TrollStore). Mit einer kostenlosen Apple-ID muss die App **alle 7 Tage neu signiert** werden. Zudem laufen Stream-Playlist-Anfragen über einen Proxy. Für die meisten iOS-Nutzer ist [Safari + wBlock](safari-wblock.md) im Alltag deutlich unkomplizierter.
+| Stärken | Grenzen |
+| :--- | :--- |
+| Echtes natives Twitch-App-Gefühl auf iOS | Erfordert **Sideloading** (AltStore / SideStore / Feather / TrollStore) |
+| Preroll-Adblock (Live & VOD), Banner-Filter & **7TV/BTTV/FFZ** | Kostenlose Apple-ID: **alle 7 Tage neu signieren** |
+| Überspringt Proxy automatisch bei Abo, Turbo oder Whitelist | Playlist-Anfragen laufen über Proxy-Server |
 
 ---
 
 ## Offizielle Quellen
 
-* **GitHub-Repository & `apps.json`-Quelle:** [github.com/gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock)
-* **Sideloading-Tools (Beispiele):** [SideStore](https://sidestore.io/) oder [AltStore](https://altstore.io/)
+* **GitHub & Releases:** [github.com/gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock)
+* **Offizielle `apps.json`-Quelle (AltStore/SideStore/Feather):** `https://raw.githubusercontent.com/gunnerkidBT/TwitchAdBlock/master/apps.json`
+* **Sideloading-Tools:** [SideStore](https://sidestore.io/) · [AltStore](https://altstore.io/)
 
 ---
 
-## Schritt-für-Schritt-Einrichtung (Überblick)
+## Einrichtung
 
-1. Richte auf deinem iPhone/iPad ein Sideloading-Tool wie **SideStore** oder **AltStore** (oder auf unterstützten iOS-Versionen **TrollStore**) über dessen offizielle Anleitung ein.
-2. Öffne [github.com/gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock).
-3. Füge die im Repository bereitgestellte offizielle **`apps.json`-Quelle** in SideStore/AltStore hinzu (oder lade die offizielle `.ipa` aus den GitHub-Releases).
-4. Installiere die App über dein Sideloading-Tool und melde dich mit deinem Twitch-Konto an.
-5. Konfiguriere in den Mod-Einstellungen innerhalb der App bei Bedarf Proxy- und Emote-Optionen.
+1. Richte **SideStore** oder **AltStore** (bzw. **Feather** / **TrollStore**) laut offizieller Anleitung ein.
+2. Füge unter **Sources** die offizielle `apps.json`-URL aus [gunnerkidBT/TwitchAdBlock](https://github.com/gunnerkidBT/TwitchAdBlock) hinzu *(oder lade die `.ipa` aus den Releases – bei knappen App-IDs mit kostenloser Apple-ID die `-noplugins`-IPA nutzen)*.
+3. Installiere **TwitchMods**, melde dich an und passe bei Bedarf Proxy, Emotes und Declutter im Account-Menü unter **TwitchMods** an.
 
 ---
 
-## Tipps & Fehlerbehebung
-
-* **App öffnet nach 7 Tagen nicht mehr:** Bei einer kostenlosen Apple-ID läuft die Signatur nach 7 Tagen ab – öffne SideStore/AltStore und aktualisiere (Refresh) die App rechtzeitig.
-
----
-
-[← Zurück zur Übersicht](../README.md)
+[← Zurück zur Übersicht](../README.md) · Einfacher ohne Sideloading: [Safari + wBlock →](safari-wblock.md)
