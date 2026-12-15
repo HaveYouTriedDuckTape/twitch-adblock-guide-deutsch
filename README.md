@@ -1,9 +1,4 @@
-<div align="center">
-
 # Twitch ohne Werbung
-
-</div>
-
 ---
 
 ## ⚡ Schnellauswahl
