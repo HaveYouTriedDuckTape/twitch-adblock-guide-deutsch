@@ -106,3 +106,10 @@ Klicke auf einen Namen für den Steckbrief, offizielle Quellen und die Schritt-f
 * **AdGuard für iOS (allein):** Klassische Content-Blocker/DNS-Filter greifen nicht gegen SSAI → stattdessen [Safari + wBlock](docs/safari-wblock.md).
 
 </details>
+---
+
+## ☕ Support
+
+Wenn dir dieser Leitfaden Zeit gespart hat, freue ich mich über eine freiwillige Unterstützung:
+
+[![Ko-fi](https://img.shields.io/badge/Support_auf_Ko--fi-F16061?style=flat-square&logo=kofi&logoColor=ffffff)](https://ko-fi.com/haveyoutriedducktape)
