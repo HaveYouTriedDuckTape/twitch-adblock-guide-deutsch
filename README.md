@@ -2,8 +2,6 @@
 
 # Twitch ohne Werbung
 
-**Lösungen & Kurzanleitungen für Desktop, Mobilgeräte und Smart TV.**
-
 </div>
 
 ---
