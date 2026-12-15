@@ -2,13 +2,7 @@
 
 # Twitch ohne Werbung
 
-**Geprüfte Lösungen & Kurzanleitungen für Desktop, Mobilgeräte und Smart TV.**
-
-![Stand](https://img.shields.io/badge/Stand-12%2F2026-2563eb?style=flat-square)
-![Quellen](https://img.shields.io/badge/Links-Nur%20offizielle%20Quellen-16a34a?style=flat-square)
-![Hosting](https://img.shields.io/badge/Downloads-Kein%20eigenes%20Hosting-475569?style=flat-square)
-
-[Schnellauswahl](#-schnellauswahl) · [Alle Lösungen](#-alle-lösungen-im-vergleich) · [Troubleshooting](#-schnelle-fehlerbehebung) · [Hinweise](#-hintergrund--alternativen)
+**Lösungen & Kurzanleitungen für Desktop, Mobilgeräte und Smart TV.**
 
 </div>
 
