@@ -1,5 +1,4 @@
 # Twitch ohne Werbung
----
 
 ## ⚡ Schnellauswahl
 
